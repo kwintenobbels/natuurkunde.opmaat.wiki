@@ -1,1 +1,3 @@
-Welcome to the natuurkunde.opmaat wiki!
+Hier kan informatie over de cursus komen... 
+
+--> een lange Readme met meerdere pagina's
